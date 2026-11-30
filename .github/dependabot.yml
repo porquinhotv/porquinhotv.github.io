@@ -1,0 +1,15 @@
+# Verificacao mensal das dependencias Python e das actions dos workflows.
+#
+# Os PRs do Dependabot nao correm testes: nenhum workflow corre em
+# pull_request. Cada merge no main publica o site, por isso correr as duas
+# suites no branch do PR antes de cada merge.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
