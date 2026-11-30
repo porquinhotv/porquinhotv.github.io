@@ -8,6 +8,7 @@ NOTAS-*.md
 HANDOVER.md
 INSTRUCOES.md
 kb/
+.claude/settings.local.json
 
 # Saida da colheita local do Google Noticias e sondas feitas a mao.
 # Nunca versionados: tem caminhos locais e o ritmo de trabalho de uma pessoa.
