@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(python -m unittest *)",
+      "Bash(.venv/Scripts/python.exe -m unittest *)",
+      "Bash(node --test *)",
+      "Bash(py -m http.server *)",
+      "Bash(python -m http.server *)",
+      "PowerShell(git status *)",
+      "PowerShell(git diff *)",
+      "PowerShell(git log *)",
+      "PowerShell(python -m unittest *)",
+      "PowerShell(.venv\\Scripts\\python.exe -m unittest *)",
+      "PowerShell(.venv/Scripts/python.exe -m unittest *)",
+      "PowerShell(node --test *)",
+      "PowerShell(py -m http.server *)",
+      "PowerShell(python -m http.server *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/.env)",
+      "Read(./**/.env.*)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./**/secrets/**)",
+      "Read(./**/*credentials*)"
+    ]
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  }
+}
