@@ -65,7 +65,7 @@ jobs:
         # Idem: mesmo que o passo anterior tenha sido cortado, o que foi
         # escrito ate ali fica disponivel como artefacto da corrida.
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: levantamento
           path: levantamento/
