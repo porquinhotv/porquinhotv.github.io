@@ -3890,8 +3890,48 @@
      "titulo": ""
     }
    ]
+  },
+  {
+   "canais": [
+    "cnn-portugal"
+   ],
+   "canal": "cnn-portugal",
+   "confianca": "alta",
+   "data": "2026-12-02",
+   "data_origem": "declarada",
+   "fonte": "curadoria",
+   "fontes_distintas": 0,
+   "id": "e664563c77ac",
+   "origem": "canal",
+   "primeira_vez": "2026-12-04",
+   "principal_declarado": false,
+   "programa": "",
+   "prova_url": "https://www.instagram.com/p/Dgdcp9YBW9J/",
+   "publicado_em": "2026-12-02",
+   "rondas": 0,
+   "titulo": "",
+   "transmissoes": [
+    {
+     "bloco": "e664563c77ac",
+     "canal": "cnn-portugal",
+     "confianca": "alta",
+     "data": "2026-12-02",
+     "data_origem": "declarada",
+     "entrevista": "e664563c77ac",
+     "fonte": "curadoria",
+     "fontes_distintas": 0,
+     "id": "curadoria:0d4c91ad96f9",
+     "origem": "canal",
+     "primeira_vez": "2026-12-04",
+     "programa": "",
+     "prova_url": "https://www.instagram.com/p/Dgdcp9YBW9J/",
+     "publicado_em": "2026-12-02",
+     "rondas": 0,
+     "titulo": ""
+    }
+   ]
   }
  ],
  "esquema": 2,
- "total": 93
+ "total": 94
 }

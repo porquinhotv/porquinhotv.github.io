@@ -786,6 +786,15 @@
     }
    },
    "data": "2026-12-01"
+  },
+  {
+   "canais": {
+    "cnn-portugal": {
+     "declaradas": 1,
+     "entrevistas": 1
+    }
+   },
+   "data": "2026-12-02"
   }
  ],
  "esquema": 3,
@@ -797,7 +806,7 @@
   "motor-rtp3",
   "registo-curado"
  ],
- "gerado_em": "2026-12-04T09:15:54+00:00",
+ "gerado_em": "2026-12-04T09:21:28+00:00",
  "por_ano": [
   {
    "ano": "2024",
@@ -809,7 +818,7 @@
   },
   {
    "ano": "2026",
-   "entrevistas": 44
+   "entrevistas": 45
   }
  ],
  "por_canal": [
@@ -845,7 +854,7 @@
   },
   {
    "canal": "cnn-portugal",
-   "entrevistas": 20,
+   "entrevistas": 21,
    "nome": "CNN Portugal"
   },
   {
@@ -1203,6 +1212,10 @@
   {
    "data": "2026-12-01",
    "entrevistas": 1
+  },
+  {
+   "data": "2026-12-02",
+   "entrevistas": 1
   }
  ],
  "por_mes": [
@@ -1315,13 +1328,13 @@
    "mes": "2026-11"
   },
   {
-   "entrevistas": 1,
+   "entrevistas": 2,
    "mes": "2026-12"
   }
  ],
  "por_origem": {
   "canal": {
-   "entrevistas": 72
+   "entrevistas": 73
   },
   "imprensa": {
    "entrevistas": 15
@@ -1581,7 +1594,7 @@
    "semana": "2026-W48"
   },
   {
-   "entrevistas": 1,
+   "entrevistas": 2,
    "semana": "2026-W49"
   }
  ],
@@ -1597,7 +1610,7 @@
    "de": "2024-03-20",
    "dias": 2
   },
-  "ultima_data": "2026-12-01"
+  "ultima_data": "2026-12-02"
  },
  "sujeito": {
   "id": "ventura",
@@ -1611,7 +1624,7 @@
   "pergunta": "Quantas entrevistas exclusivas deu André Ventura na televisão portuguesa?"
  },
  "totais": {
-  "entrevistas": 87
+  "entrevistas": 88
  },
- "ultimo_registo": "2026-12-01"
+ "ultimo_registo": "2026-12-02"
 }
