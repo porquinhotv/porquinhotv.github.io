@@ -724,6 +724,10 @@ remover:
   - prova: https://www.rtp.pt/play/p16206/e960391/especial-informacao
     motivo: 'era do Carneiro'
 
+  # Formulario `remover`, 2026-12-04.
+  - prova: https://www.instagram.com/p/Dgdcp9YBW9J/
+    motivo: 'a data está errada'
+
 mesma_entrevista:
   # Simulcast declarado pela propria pagina, que escreve "Em entrevista a
   # TVI/CNN Portugal". O programa e o Jornal da CNN, e e por isso que a

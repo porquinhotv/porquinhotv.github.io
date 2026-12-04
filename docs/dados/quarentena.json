@@ -334,6 +334,24 @@
    "url": "https://www.rtp.pt/play/p16206/e960391/especial-informacao"
   },
   {
+   "excerto": "",
+   "fonte": "curadoria",
+   "id_nativo": "3103c04f8584",
+   "motivo": "vetada_a_mao (a data está errada)",
+   "publicado_em": "2026-12-01",
+   "titulo": "",
+   "url": "https://www.instagram.com/p/Dgdcp9YBW9J/"
+  },
+  {
+   "excerto": "",
+   "fonte": "curadoria",
+   "id_nativo": "curadoria:9970a2277782",
+   "motivo": "vetada_a_mao (a data está errada)",
+   "publicado_em": "2026-12-01",
+   "titulo": "",
+   "url": "https://www.instagram.com/p/Dgdcp9YBW9J/"
+  },
+  {
    "excerto": "Maria da Graça Carvalho - Que ilações se devem retirar das consequências das tempestades que devastaram a região centro do país? Maria da Graç",
    "fonte": "lista-rtp-grande-entrevista",
    "id_nativo": "https://www.rtp.pt/play/p10324/e911698/grande-entrevista",
@@ -596,5 +614,5 @@
   }
  ],
  "esquema": 2,
- "total": 66
+ "total": 68
 }
