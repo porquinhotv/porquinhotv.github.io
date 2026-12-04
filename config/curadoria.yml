@@ -626,6 +626,18 @@ entrevistas:
     canal: tvi
     prova: https://cnnportugal.iol.pt/andre-ventura/orcamento-do-estado/esta-na-hora-de-deixarmos-de-ter-medidas-sempre-para-os-coitadinhos-habituais-chega-vai-mesmo-votar-contra-o-orcamento/20261123/6b04be190cf294b9345eb6bc
 
+  # Formulario `adicionar`, 2026-12-04: canal e dia lidos por quem o preencheu.
+  # Publicacao de 2026-12-01 19:21 de Lisboa, pelo identificador.
+  - data: 2026-12-01
+    canal: cmtv
+    prova: https://www.instagram.com/p/DgauCyMolYL/
+
+  # Formulario `adicionar`, 2026-12-04: canal e dia lidos por quem o preencheu.
+  # Publicacao de 2026-12-02 20:47 de Lisboa, pelo identificador.
+  - data: 2026-12-01
+    canal: cnn-portugal
+    prova: https://www.instagram.com/p/Dgdcp9YBW9J/
+
 remover:
   # Lida pelo autor a 2026-09-11: e um resumo de quinze minutos da
   # entrevista do noticiario da noite anterior, que ja esta contada pela

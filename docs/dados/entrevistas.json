@@ -3850,8 +3850,88 @@
      "titulo": ""
     }
    ]
+  },
+  {
+   "canais": [
+    "cmtv"
+   ],
+   "canal": "cmtv",
+   "confianca": "alta",
+   "data": "2026-12-01",
+   "data_origem": "declarada",
+   "fonte": "curadoria",
+   "fontes_distintas": 0,
+   "id": "0c5233f43319",
+   "origem": "canal",
+   "primeira_vez": "2026-12-04",
+   "principal_declarado": false,
+   "programa": "",
+   "prova_url": "https://www.instagram.com/p/DgauCyMolYL/",
+   "publicado_em": "2026-12-01",
+   "rondas": 0,
+   "titulo": "",
+   "transmissoes": [
+    {
+     "bloco": "0c5233f43319",
+     "canal": "cmtv",
+     "confianca": "alta",
+     "data": "2026-12-01",
+     "data_origem": "declarada",
+     "entrevista": "0c5233f43319",
+     "fonte": "curadoria",
+     "fontes_distintas": 0,
+     "id": "curadoria:91976965fbc4",
+     "origem": "canal",
+     "primeira_vez": "2026-12-04",
+     "programa": "",
+     "prova_url": "https://www.instagram.com/p/DgauCyMolYL/",
+     "publicado_em": "2026-12-01",
+     "rondas": 0,
+     "titulo": ""
+    }
+   ]
+  },
+  {
+   "canais": [
+    "cnn-portugal"
+   ],
+   "canal": "cnn-portugal",
+   "confianca": "alta",
+   "data": "2026-12-01",
+   "data_origem": "declarada",
+   "fonte": "curadoria",
+   "fontes_distintas": 0,
+   "id": "9837fa8e5ce1",
+   "origem": "canal",
+   "primeira_vez": "2026-12-04",
+   "principal_declarado": false,
+   "programa": "",
+   "prova_url": "https://www.instagram.com/p/Dgdcp9YBW9J/",
+   "publicado_em": "2026-12-01",
+   "rondas": 0,
+   "titulo": "",
+   "transmissoes": [
+    {
+     "bloco": "9837fa8e5ce1",
+     "canal": "cnn-portugal",
+     "confianca": "alta",
+     "data": "2026-12-01",
+     "data_origem": "declarada",
+     "entrevista": "9837fa8e5ce1",
+     "fonte": "curadoria",
+     "fontes_distintas": 0,
+     "id": "curadoria:9970a2277782",
+     "origem": "canal",
+     "primeira_vez": "2026-12-04",
+     "programa": "",
+     "prova_url": "https://www.instagram.com/p/Dgdcp9YBW9J/",
+     "publicado_em": "2026-12-01",
+     "rondas": 0,
+     "titulo": ""
+    }
+   ]
   }
  ],
  "esquema": 2,
- "total": 92
+ "total": 94
 }
